@@ -10,9 +10,7 @@ A two-surface app for Northline Roofing & Exteriors:
   can edit rates/multipliers, turn questions on or off, and view captured
   leads with the answers that produced their estimate.
 
-**Live demo:** `<ADD YOUR DEPLOYED FRONTEND URL HERE>`
-**Owner panel:** `<ADD YOUR DEPLOYED FRONTEND URL>/admin/login`
-**Test login:** `admin` / `roofing2026!` (or whatever you set in `ADMIN_USERNAME` / `ADMIN_PASSWORD`)
+
 
 ## Stack
 
